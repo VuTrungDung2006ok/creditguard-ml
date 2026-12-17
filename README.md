@@ -24,4 +24,4 @@ python src/train.py
 ## Limitations & Next Steps
 Currently, this project only runs as a local Python script and does not include FastAPI serving, Docker, or CI/CD yet.
 
-In addition, the model's recall is only 0.60 (missing 24 out of 60 bad-credit cases), so decision-threshold tuning and further bias testing are needed before real-world use.- [Viết 1 câu: Hiện mới chạy script cục bộ, chưa đóng gói thành FastAPI hay Docker/CI-CD.]
+In addition, the model's recall is only 0.60 (missing 24 out of 60 bad-credit cases), so decision-threshold tuning and further bias testing are needed before real-world use.
